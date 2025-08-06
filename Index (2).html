@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ກຳຈັດກິ່ນຂີ້ແຮ້: ປ່ຽນຊີວິດໃໝ່</title>
+    <!-- Noto Sans Lao Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans Lao', sans-serif; /* Changed to Noto Sans Lao */
+            background-color: #f8fafc; /* Tailwind: bg-slate-50 */
+            color: #1e293b; /* Tailwind: text-slate-800 */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem; /* Tailwind: p-6 */
+        }
+        .btn-primary {
+            background-color: #0ea5e9; /* Tailwind: bg-sky-500 */
+            color: white;
+            padding: 1rem 2.5rem; /* Tailwind: py-4 px-10 */
+            border-radius: 0.75rem; /* Tailwind: rounded-xl */
+            font-weight: 600; /* Tailwind: font-semibold */
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4); /* Custom shadow */
+        }
+        .btn-primary:hover {
+            background-color: #0284c7; /* Tailwind: bg-sky-600 */
+            transform: translateY(-2px);
+        }
+        .section-title {
+            font-size: 2.25rem; /* Tailwind: text-4xl */
+            font-weight: 700; /* Tailwind: font-bold */
+            color: #0f172a; /* Tailwind: text-slate-900 */
+            margin-bottom: 2rem; /* Tailwind: mb-8 */
+            text-align: center;
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem; /* Tailwind: rounded-2xl */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); /* Tailwind: shadow-lg */
+            padding: 2rem; /* Tailwind: p-8 */
+            margin-bottom: 1.5rem; /* Tailwind: mb-6 */
+        }
+        .testimonial-card {
+            background-color: #f0f9ff; /* Tailwind: bg-sky-50 */
+            border-left: 5px solid #0ea5e9; /* Tailwind: border-l-4 border-sky-500 */
+            padding: 1.5rem; /* Tailwind: p-6 */
+            border-radius: 0.75rem; /* Tailwind: rounded-xl */
+            margin-bottom: 1.5rem;
+        }
+        .faq-item {
+            background-color: white;
+            border-radius: 0.75rem; /* Tailwind: rounded-xl */
+            padding: 1.25rem; /* Tailwind: p-5 */
+            margin-bottom: 1rem; /* Tailwind: mb-4 */
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .faq-item:hover {
+            background-color: #f0f9ff; /* Tailwind: bg-sky-50 */
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+        .faq-answer.open {
+            max-height: 200px; /* Adjust as needed based on content */
+            transition: max-height 0.5s ease-in;
+        }
+        .social-icon {
+            font-size: 2.5rem; /* Larger icons */
+            color: #cbd5e1; /* Tailwind: text-slate-300 */
+            transition: color 0.3s ease;
+        }
+        .social-icon:hover {
+            color: #0ea5e9; /* Tailwind: text-sky-500 */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-sky-500 to-blue-600 text-white py-20 md:py-32 text-center rounded-b-3xl shadow-xl">
+        <div class="container">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                ກຳຈັດກິ່ນຂີ້ແຮ້ໃຫ້ໝົດໄປຢ່າງຖາວອນ ດ້ວຍການຜ່າຕັດນ້ອຍ
+            </h1>
+            <p class="text-xl md:text-2xl font-light mb-8 opacity-90">
+                ເອົາຄວາມໝັ້ນໃຈຂອງທ່ານຄືນມາອີກຄັ້ງ ໂດຍບໍ່ຕ້ອງກັງວົນເລື່ອງກິ່ນໂຕອີກຕໍ່ໄປ
+            </p>
+            <a href="#cta-section" class="btn-primary inline-block">
+                ຈອງປຶກສາຟຣີ!
+            </a>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-16 md:py-24">
+        <div class="container text-center">
+            <h2 class="section-title">ທ່ານກຳລັງປະເຊີນກັບບັນຫາເຫຼົ່ານີ້ຢູ່ບໍ?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-4 text-slate-700">ຄວາມບໍ່ໝັ້ນໃຈ</h3>
+                    <p class="text-slate-600">ທ່ານຮູ້ສຶກບໍ່ໝັ້ນໃຈຍ້ອນບັນຫາກິ່ນຂີ້ແຮ້ບໍ? ຕ້ອງຄອຍຫຼີກລ່ຽງການເຂົ້າສັງຄົມ ແລະ ຍົກແຂນບໍ່ໄດ້?</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-4 text-slate-700">ການໃສ່ເສື້ອຜ້າ</h3>
+                    <p class="text-slate-600">ໃສ່ໄດ້ແຕ່ເສື້ອແຂນຍາວ ແລະຕ້ອງຄອຍກັງວົນຢູ່ຕະຫຼອດເວລາວ່າຄົນອ້ອມຂ້າງຈະໄດ້ກິ່ນບໍ?</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-4 text-slate-700">ວິທີແກ້ໄຂຊົ່ວຄາວ</h3>
+                    <p class="text-slate-600">ຢາທາ, ສະເປພົ່ນ, ຫຼືລູກກິ້ງຊ່ວຍໄດ້ພຽງຊົ່ວຄາວ, ແຕ່ກິ່ນກໍຍັງກັບມາຄືເກົ່າ.</p>
+                </div>
+            </div>
+            <p class="text-lg mt-8 text-slate-700">
+                ພວກເຮົາເຂົ້າໃຈຄວາມທໍລະມານທີ່ທ່ານກຳລັງປະເຊີນຢູ່, ແລະພວກເຮົາພ້ອມທີ່ຈະຊ່ວຍທ່ານແກ້ໄຂບັນຫານີ້.
+            </p>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="bg-sky-50 py-16 md:py-24 rounded-t-3xl shadow-inner">
+        <div class="container text-center">
+            <h2 class="section-title">ວິທີແກ້ໄຂທີ່ດີທີ່ສຸດສໍາລັບທ່ານ</h2>
+            <p class="text-lg mb-10 text-slate-700">
+                ພວກເຮົາຂໍສະເໜີວິທີແກ້ໄຂທີ່ຍືນຍົງກວ່າ ເພື່ອໃຫ້ທ່ານໄດ້ຄວາມໝັ້ນໃຈຄືນມາອີກຄັ້ງ.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card text-left">
+                    <h3 class="text-2xl font-semibold mb-3 text-slate-700">ການຜ່າຕັດນ້ອຍເພື່ອຢຸດກິ່ນຂີ້ແຮ້</h3>
+                    <ul class="list-disc list-inside space-y-3 text-slate-600">
+                        <li><strong>ໄດ້ຜົນຖາວອນ:</strong> ເປັນການກໍາຈັດຕົ້ນເຫດຂອງກິ່ນຄື <strong>ຕ່ອມເຫື່ອ</strong> ອອກໄປຢ່າງຖາວອນ.</li>
+                        <li><strong>ປອດໄພ:</strong> ດໍາເນີນການໂດຍແພດຜູ້ຊ່ຽວຊານທີ່ມີປະສົບການໂດຍກົງ.</li>
+                        <li><strong>ໃຊ້ເວລາບໍ່ດົນ:</strong> ຂັ້ນຕອນການຜ່າຕັດໃຊ້ເວລາພຽງ 1 ຊົ່ວໂມງ.</li>
+                        <li><strong>ພັກຟື້ນໄວ:</strong> ທ່ານສາມາດກັບໄປໃຊ້ຊີວິດປະຈໍາວັນໄດ້ໄວ.</li>
+                    </ul>
+                </div>
+                <div class="card text-left">
+                    <h3 class="text-2xl font-semibold mb-3 text-slate-700">ຜົນໄດ້ຮັບທີ່ຄາດຫວັງ</h3>
+                    <p class="text-slate-600 mb-4">
+                        ວິທີການນີ້ປອດໄພ, ໄດ້ຜົນໄວ, ແລະສາມາດກໍາຈັດກິ່ນຂີ້ແຮ້ໄດ້ຢ່າງຖາວອນ. ທ່ານຈະໄດ້ຄວາມໝັ້ນໃຈຄືນມາອີກຄັ້ງ.
+                    </p>
+                    <p class="text-slate-600">
+                        ຂັ້ນຕອນການຜ່າຕັດໃຊ້ເວລາບໍ່ດົນ, ພັກຟື້ນໄວ, ສາມາດກັບໄປໃຊ້ຊີວິດປະຈໍາວັນໄດ້ຕາມປົກກະຕິ.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 md:py-24">
+        <div class="container text-center">
+            <h2 class="section-title">ສິ່ງທີ່ລູກຄ້າເວົ້າ</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="testimonial-card">
+                    <p class="italic text-slate-700 mb-4">
+                        "ຫຼັງຈາກຜ່າຕັດ, ຄວາມກັງວົນເລື່ອງກິ່ນໂຕກໍໝົດໄປເລີຍ! ຕອນນີ້ສາມາດຍົກແຂນໄດ້ຢ່າງໝັ້ນໃຈ."
+                    </p>
+                    <p class="font-semibold text-slate-800">- ຊື່ລູກຄ້າ A</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="italic text-slate-700 mb-4">
+                        "ຊີວິດປ່ຽນໄປເລີຍ! ບໍ່ຕ້ອງຄອຍກັງວົນເລື່ອງກິ່ນອີກຕໍ່ໄປ. ຂອບໃຈຫຼາຍໆ!"
+                    </p>
+                    <p class="font-semibold text-slate-800">- ຊື່ລູກຄ້າ B</p>
+                </div>
+            </div>
+            <div class="mt-12">
+                <h3 class="text-2xl font-semibold mb-6 text-slate-700">ຮູບພາບກ່ອນ-ຫຼັງ</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Placeholder for Before/After Images -->
+                    <div class="bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                        <img src="https://placehold.co/600x400/e2e8f0/64748b?text=ກ່ອນປິ່ນປົວ" alt="Before Treatment" class="w-full h-auto object-cover rounded-xl">
+                        <p class="p-4 text-slate-700 font-medium">ກ່ອນປິ່ນປົວ</p>
+                    </div>
+                    <div class="bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                        <img src="https://placehold.co/600x400/e2e8f0/64748b?text=ຫຼັງປິ່ນປົວ" alt="After Treatment" class="w-full h-auto object-cover rounded-xl">
+                        <p class="p-4 text-slate-700 font-medium">ຫຼັງປິ່ນປົວ</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-500 mt-4">
+                    *ຜົນລັບອາດແຕກຕ່າງກັນໄປໃນແຕ່ລະບຸກຄົນ.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta-section" class="bg-gradient-to-r from-blue-600 to-sky-500 text-white py-16 md:py-24 text-center rounded-t-3xl shadow-xl">
+        <div class="container">
+            <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-6">
+                ປ່ຽນຊີວິດຂອງທ່ານໃຫ້ດີຂຶ້ນມື້ນີ້!
+            </h2>
+            <p class="text-xl md:text-2xl font-light mb-8 opacity-90">
+                ພວກເຮົາພ້ອມທີ່ຈະຊ່ວຍທ່ານປ່ຽນຄວາມບໍ່ໝັ້ນໃຈໃຫ້ເປັນຄວາມສຸກ.
+            </p>
+            <div class="bg-white text-sky-700 p-6 md:p-8 rounded-2xl shadow-lg inline-block mb-8">
+                <p class="text-2xl md:text-3xl font-bold">
+                    ໂປຣໂມຊັນພິເສດ!
+                </p>
+                <p class="text-xl md:text-2xl mt-2">
+                    ສໍາລັບ <span class="text-red-600 font-bold">10 ທ່ານທໍາອິດ</span>ທີ່ຈອງ, ຮັບສ່ວນຫຼຸດ <span class="text-green-600 font-bold">20%</span> ທັນທີ!
+                </p>
+            </div>
+            <a href="javascript:void(0);" class="btn-primary inline-block text-2xl md:text-3xl" onclick="showLoading()">
+                ຈອງປຶກສາຟຣີ!
+            </a>
+            <p id="loading-message" class="mt-4 text-lg hidden">ກຳລັງໂຫຼດ...</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 md:py-24">
+        <div class="container">
+            <h2 class="section-title">ຄໍາຖາມທີ່ພົບເລື້ອຍ</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg md:text-xl font-semibold text-slate-700">ການຜ່າຕັດເຈັບບໍ່?</h3>
+                        <span class="text-sky-500 text-2xl">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="mt-3 text-slate-600">ບໍ່ເຈັບ. ແພດຈະສັກຢາຊາໃນບໍລິເວນທີ່ຜ່າຕັດ, ທ່ານຈະບໍ່ຮູ້ສຶກເຈັບໃນລະຫວ່າງຂັ້ນຕອນ.</p>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg md:text-xl font-semibold text-slate-700">ໃຊ້ເວລາພັກຟື້ນດົນປານໃດ?</h3>
+                        <span class="text-sky-500 text-2xl">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="mt-3 text-slate-600">ທ່ານສາມາດກັບໄປໃຊ້ຊີວິດປະຈໍາວັນໄດ້ຕາມປົກກະຕິພາຍໃນ 2-3 ມື້. ແພດຈະໃຫ້ຄໍາແນະນໍາການດູແລຫຼັງການຜ່າຕັດຢ່າງລະອຽດ.</p>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg md:text-xl font-semibold text-slate-700">ຜົນລັບຈະຢູ່ໄດ້ຖາວອນບໍ?</h3>
+                        <span class="text-sky-500 text-2xl">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="mt-3 text-slate-600">ແມ່ນແລ້ວ, ການຜ່າຕັດແມ່ນການກຳຈັດຕ່ອມເຫື່ອທີ່ເປັນສາເຫດຂອງກິ່ນອອກໄປໂດຍກົງ, ເຮັດໃຫ້ຜົນລັບຢູ່ໄດ້ຢ່າງຖາວອນ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="bg-slate-800 text-white py-16 md:py-20 rounded-b-3xl">
+        <div class="container text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">ຕິດຕໍ່ພວກເຮົາ</h2>
+            <p class="text-lg mb-4">
+                ຖ້າທ່ານມີຄໍາຖາມເພີ່ມເຕີມ ຫຼື ຕ້ອງການຈອງການປຶກສາ, ກະລຸນາຕິດຕໍ່ພວກເຮົາ:
+            </p>
+            <p class="text-2xl font-semibold mb-2">ເບີໂທ: <a href="tel:021752666" class="text-sky-400 hover:underline">021 752 666</a></p>
+            <p class="text-lg mb-2">ທີ່ຢູ່: ບ້ານ ໂພນທັນ, ເມືອງ ໄຊເສດຖາ, ນະຄອນຫຼວງວຽງຈັນ, ສປປ ລາວ</p>
+            <p class="text-lg mb-8">
+                <a href="https://maps.app.goo.gl/Qw22nH6ANAbeWiF27" target="_blank" class="text-sky-400 hover:underline">ເບິ່ງແຜນທີ່</a>
+            </p>
+
+            <!-- Social Media Links -->
+            <div class="flex justify-center space-x-6">
+                <a href="https://www.facebook.com/LandChangHospital8" target="_blank" class="social-icon hover:text-blue-500" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/8562093032254" target="_blank" class="social-icon hover:text-green-500" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.tiktok.com/@youraccount" target="_blank" class="social-icon hover:text-gray-400" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll for CTA button
+        document.querySelector('a[href="#cta-section"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+
+        // FAQ Toggle Functionality
+        function toggleFAQ(element) {
+            const answer = element.querySelector('.faq-answer');
+            const icon = element.querySelector('span');
+            if (answer.classList.contains('open')) {
+                answer.classList.remove('open');
+                answer.style.maxHeight = null;
+                icon.textContent = '+';
+            } else {
+                answer.classList.add('open');
+                answer.style.maxHeight = answer.scrollHeight + "px";
+                icon.textContent = '-';
+            }
+        }
+
+        // Simple loading message for CTA click
+        function showLoading() {
+            const loadingMessage = document.getElementById('loading-message');
+            loadingMessage.classList.remove('hidden');
+            // In a real application, you would integrate with a form submission or an API call here
+            // For this example, we'll just hide it after a few seconds
+            setTimeout(() => {
+                loadingMessage.classList.add('hidden');
+                // Optionally, you could redirect to a booking page or show a success message
+                alert('ການຈອງສຳເລັດ! ທີມງານຂອງພວກເຮົາຈະຕິດຕໍ່ກັບທ່ານໃນໄວໆນີ້.');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
